@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tailwind</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="sticky top-0 bg-white shadow z-50">
+      <div class="w-[90%] mx-auto ">
+        <div class="flex justify-between items-center">
+          <i class="fa-solid fa-bars fa-beat-fade fa-lg max-xl:block "></i>
+          <ul class="flex items-center gap-10 max-xl:hidden">
+            <li>Состав работ</li>
+            <li>Рассчитать</li>
+            <li>Наши работы</li>
+            <li>Видеообзор</li>
+            <li>Отзывы</li>
+          </ul>
+          <div class="flex items-center gap-5">
+            <h2 class="">+7 333 333 33 33</h2>
+            <button
+              class="px-[32px] py-[12px] bg-[#621f2a] text-white rounded-[43px]"
+            >
+              <p class="text-xs font-medium text-white">Заказать звонок</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section class="w-[90%] mx-auto my-5 max-2xl:grid grid-cols-[80%_20%] gap-4">
+      <div
+        class="bg-[url('/img/showcase.png')] bg-cover bg-center bg-no-repeat h-[500px] p-30"
+      >
+        <h1 class="font-semibold text-white text-6xl w-[30%]  max-2xl:font-normal">
+          Премиальные гриль-кухни
+        </h1>
+        <p class="font-semibold text-white text-2xl py-2">
+          Проектирование. Изготовление. Установка.
+        </p>
+      </div>
+      <div class="flex justify-center">
+        <div
+     class="bg-red-950 w-[30%] flex justify-between items-center px-2 py-5 rounded-[20px] top-[-20px] relative max-2xl:flex-col max-2xl:h-[60%] max-2xl:w-full"
+        >
+          <div class="flex items-center  max-2xl:flex-col">
+            <i class="fa-solid fa-phone" style="color: #ffffff"></i>
+            <p class="text-white font-medium text-xl px-2">Заказать звонок</p>
+          </div>
+          <div class="flex items-center  max-2xl:flex-col">
+            <i style="color: #ffffff" class="fa-brands fa-telegram"></i>
+            <p class="text-white font-medium text-xl px-2">Telegram</p>
+          </div>
+          <div class="flex items-center  max-2xl:flex-col">
+            <i class="fa-brands fa-whatsapp" style="color: #ffffff"></i>
+            <p class="text-white font-medium text-base px-2">Whatsapp</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="w-[90%] mx-auto my-5">
+      <h1 class="font-bold text-4xl text-center">Преимущества</h1>
+      <div
+        class="flex justify-around w-[80%] mx-auto bg-[#f3f3f3] shadow-2xs p-10 max-2xl:grid grid-cols-3 gap-4"
+      >
+        <div class="w-[20%]">
+          <svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g clip-path="url(#clip0_6501_7248)">
+              <path
+                d="M24.64 9.4856L12.9687 21.1568L7.35934 15.5474L6.45435 16.4524L12.9687 22.9668L25.545 10.3906L24.64 9.4856Z"
+                fill="#373E46"
+              />
+              <path
+                d="M16 0C7.17749 0 0 7.17749 0 16C0 24.8225 7.17749 32 16 32C24.8225 32 32 24.8225 32 16C32 7.17749 24.8225 0 16 0ZM16 30.72C7.88313 30.72 1.27998 24.1168 1.27998 15.9999C1.27998 7.88307 7.88313 1.27998 16 1.27998C24.1169 1.27998 30.72 7.88313 30.72 16C30.72 24.1169 24.1169 30.72 16 30.72Z"
+                fill="#373E46"
+              />
+            </g>
+            <defs>
+              <clipPath id="clip0_6501_7248">
+                <rect width="32" height="32" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+          <h2 class="font-semibold text-lg text-[#373e46]">
+            Открытые и закрытые зоны
+          </h2>
+          <p class="font-medium text-lg text-[#747474] max-2xl:text-sm">
+            Гриль-кухни можно устанавливать на открытых и закрытых площадках
+          </p>
+        </div>
+        <div class="w-[20%]">
+          <svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g clip-path="url(#clip0_6501_7248)">
+              <path
+                d="M24.64 9.4856L12.9687 21.1568L7.35934 15.5474L6.45435 16.4524L12.9687 22.9668L25.545 10.3906L24.64 9.4856Z"
+                fill="#373E46"
+              />
+              <path
+                d="M16 0C7.17749 0 0 7.17749 0 16C0 24.8225 7.17749 32 16 32C24.8225 32 32 24.8225 32 16C32 7.17749 24.8225 0 16 0ZM16 30.72C7.88313 30.72 1.27998 24.1168 1.27998 15.9999C1.27998 7.88307 7.88313 1.27998 16 1.27998C24.1169 1.27998 30.72 7.88313 30.72 16C30.72 24.1169 24.1169 30.72 16 30.72Z"
+                fill="#373E46"
+              />
+            </g>
+            <defs>
+              <clipPath id="clip0_6501_7248">
+                <rect width="32" height="32" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+          <h2 class="font-semibold text-lg text-[#373e46]">
+            Выбор конфигурации
+          </h2>
+          <p class="font-medium text-lg text-[#747474] max-2xl:text-sm">
+            Проектируем и изготавливаем кухни любой геометрической формы
+          </p>
+        </div>
+        <div class="w-[20%]">
+          <svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g clip-path="url(#clip0_6501_7248)">
+              <path
+                d="M24.64 9.4856L12.9687 21.1568L7.35934 15.5474L6.45435 16.4524L12.9687 22.9668L25.545 10.3906L24.64 9.4856Z"
+                fill="#373E46"
+              />
+              <path
+                d="M16 0C7.17749 0 0 7.17749 0 16C0 24.8225 7.17749 32 16 32C24.8225 32 32 24.8225 32 16C32 7.17749 24.8225 0 16 0ZM16 30.72C7.88313 30.72 1.27998 24.1168 1.27998 15.9999C1.27998 7.88307 7.88313 1.27998 16 1.27998C24.1169 1.27998 30.72 7.88313 30.72 16C30.72 24.1169 24.1169 30.72 16 30.72Z"
+                fill="#373E46"
+              />
+            </g>
+            <defs>
+              <clipPath id="clip0_6501_7248">
+                <rect width="32" height="32" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+          <h2 class="font-semibold text-lg text-[#373e46]">
+            Встроенная бытовая техника
+          </h2>
+          <p class="font-medium text-lg text-[#747474] max-2xl:text-sm"></p>
+          Подготавливаем модули под любую встроенную технику
+        </div>
+      </div>
+    </section>
+    <section class="w-[90%] mx-auto my-5">
+      <div class="flex justify-between items-center max-2xl:flex-col max-2xl:items-center ">
+        <div class="">
+          <img src="./img/main.png" alt="" />
+          <div class="w-[70%]">
+            <h2 class="font-semibold text-2xl text-[#373e46]">
+              Удобная конфигурация
+            </h2>
+            <p class="font-normal text-lg text-[#747474]">
+              Подберем оптимальную форму гриль-кухни, размер и наполнение
+              каждого модуля под ваши цели и задачи
+            </p>
+            <a href=""
+              >Подробнее
+              <i class="fa-solid fa-right-long" style="color: #b44646"></i
+            ></a>
+          </div>
+        </div>
+        <div class="">
+          <img src="./img/main1.png" alt="" />
+          <div class="">
+            <div class="w-[70%]">
+              <h2 class="font-semibold text-2xl text-[#373e46]">
+                Вcтроенная техника
+              </h2>
+              <p class="font-normal text-lg text-[#747474]">
+                Подготовим модули и аккуратно встроим бытовую технику, мойку,
+                газовый и керамический гриль.
+              </p>
+              <a href=""
+                >Подробнее
+                <i class="fa-solid fa-right-long" style="color: #b44646"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <img src="./img/main1.png" alt="" />
+          <div class="w-[70%]">
+            <h2 class="font-semibold text-2xl text-[#373e46]">
+              Выбор материалов
+            </h2>
+            <p class="font-normal text-lg text-[#747474]">
+              Вы можете выбрать материал, цвет и текстуру фасада, и столешницы.
+            </p>
+            <a href=""
+              >Подробнее
+              <i class="fa-solid fa-right-long" style="color: #b44646"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="w-[90%] mx-auto my-5">
+      <h1 class="font-bold text-4xl text-[#373e46] text-center">
+        Состав работ
+      </h1>
+      <div class="flex justify-between ">
+        <div class="flex flex-col items-start max-2xl-flex-row max-2xl:items-center">
+          <div class="flex items-center gap-2">
+            <img src="./img/number.png" alt="" />
+            <p>Выбор конфигурации</p>
+          </div>
+          <div class="w-1 h-8 bg-[#e6e6e6] mx-4.5 my-2"></div>
+          <div class="flex items-center gap-2">
+            <img src="./img/number2.png" alt="" />
+            <p>Выбор материала и цвета</p>
+          </div>
+          <div class="w-1 h-8 bg-[#e6e6e6] mx-4.5 my-2"></div>
+          <div class="flex items-center gap-2">
+            <img src="./img/number3.png" alt="" />
+            <p>Дизайн-проект и изготовление</p>
+          </div>
+          <div class="w-1 h-8 bg-[#e6e6e6] mx-4.5 my-2"></div>
+          <div class="flex items-center gap-2">
+            <img src="./img/number4.png" alt="" />
+            <p>Установка</p>
+          </div>
+        </div>
+        <div class="">
+          <img src="./img/picture.png" alt="" />
+        </div>
+      </div>
+    </section>
+    <section class="w-[90%] mx-auto my-5">
+      <h1 class="font-bold text-4xl text-[#373e46] text-center">Наши работы</h1>
+      <div
+        class="bg-[url('/img/picture1.png')] bg-cover bg-center bg-no-repeat h-[929px]"
+      >
+        <div class="flex justify-end items-center h-[929px] mx-40">
+          <div class="w-[25%] backdrop-blur-md bg-[rgba(55,62,70,0.5)] p-3">
+            <h1 class="font-semibold text-2xl text-[#ffffff]">
+              Гриль-кухня из композитного материала
+            </h1>
+            <div class="flex justify-between">
+              <p class="font-medium text-lg text-[#fff]">Материал:</p>
+              <p class="font-medium text-lg text-[#fff]">композитный HPL</p>
+            </div>
+            <div class="flex justify-between">
+              <p class="font-medium text-lg text-[#fff]">Тип размещения:</p>
+              <p class="font-medium text-lg text-[#fff]">закрытая терраса</p>
+            </div>
+            <div class="flex justify-between">
+              <p class="font-medium text-lg text-[#fff]">Конфигурация:</p>
+              <p class="font-medium text-lg text-[#fff]">прямая</p>
+            </div>
+            <p class="font-medium text-sm text-[rgba(255,255,255,0.8)]">
+              * Оборудование и столешницы не входят в стоимость кухни
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="w-[90%] mx-auto my-5 flex items-center justify-center flex-col"
+    >
+      <h1 class="font-bold text-4xl text-[#373e46] text-center mb-10">
+        Наши работы
+      </h1>
+      <video
+        class=""
+        src="./img/video.mp4"
+        controls
+        poster="./img/poster.png"
+      ></video>
+    </section>
+    <section class="w-[70%] mx-auto my-5">
+      <h1 class="font-bold text-4xl text-[#373e46] text-center mb-10">
+        Отзывы наших клиентов
+      </h1>
+      <div class="flex justify-between items-center">
+        <div class="shadow-xl bg-white rounded-[20px] rounded-tr-[20px]">
+          <img src="./img/picture2.png" alt="" />
+          <h2 class="font-semibold text-2xl text-[#373e46]">Дмитрий К.</h2>
+          <p class="font-normal text-lg text-[#747474]">
+            Отличная кухня, быстро договорились, <br />
+            произвели замеры и разработали <br />
+            проект! Отличная компания!
+          </p>
+          <a href=""
+            >Подробнее
+            <i class="fa-solid fa-right-long" style="color: #b44646"></i
+          ></a>
+        </div>
+        <div class="shadow-xl bg-white rounded-[20px]">
+          <img src="./img/picture2.png" alt="" />
+          <h2 class="font-semibold text-2xl text-[#373e46]">Сергей В.</h2>
+          <p class="font-normal text-lg text-[#747474]">
+            Отличная кухня, быстро договорились, <br />
+            произвели замеры и разработали <br />
+            проект! Отличная компания!
+          </p>
+          <a href=""
+            >Подробнее
+            <i class="fa-solid fa-right-long" style="color: #b44646"></i
+          ></a>
+        </div>
+        <div class="shadow-xl bg-white rounded-[20px]">
+          <img src="./img/picture2.png" alt="" />
+          <h2 class="font-semibold text-2xl text-[#373e46]">Андрей К.</h2>
+          <p class="font-normal text-lg text-[#747474]">
+            Отличная кухня, быстро договорились, <br />
+            произвели замеры и разработали <br />
+            проект! Отличная компания!
+          </p>
+          <a href=""
+            >Подробнее
+            <i class="fa-solid fa-right-long" style="color: #b44646"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+    <section class="w-[90%] mx-auto my-5">
+      <h1 class="font-bold text-4xl text-[#373e46] text-center mb-10">Мы являемся дилером</h1>
+      <div class="flex justify-between items-center">
+        <div>
+          <img src="./img/logo1.png" alt="" />
+        </div>
+        <div>
+          <img src="./img/logo2.png" alt="" />
+        </div>
+        <div>
+          <img src="./img/logo3.png" alt="" />
+        </div>
+        <div>
+          <img src="./img/logo4.png" alt="" />
+        </div>
+        <div>
+          <img src="./img/logo5.png" alt="" />
+        </div>
+    </section>
+    <section class="w-[70%] mx-auto my-5">
+      <h1 class="font-bold text-4xl text-[#373e46] text-center mb-10">Наши магазины</h1>
+       <div class="flex justify-between items-center">
+        <div class="">
+          <img src="./img/1.png" alt="" />
+          <h2 class="font-semibold text-2xl text-[#373e46]">Москва</h2>
+          <p class="font-normal text-lg text-[#747474]">
+            Калужское шоссе, поселение Сосенское, ул. Сосновская 3Б
+          </p>
+        </div>
+        <div class="">
+          <img src="./img/2.png" alt="" />
+          <h2 class="font-semibold text-2xl text-[#373e46]">Москва</h2>
+          <p class="font-normal text-lg text-[#747474]">
+          Калужское шоссе, поселение Десеновское, деревня Десна, ул. Рябиновая 15
+          </p>
+        </div>
+        <div class="">
+          <img src="./img/3.png" alt="" />
+          <h2 class="font-semibold text-2xl text-[#373e46]">Санкт-Петербург</h2>
+          <p class="font-normal text-lg text-[#747474]">
+            Межевой канал 5 АХ
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer class="w-[90%] mx-auto my-5 grid grid-cols-[60%_40%] gap-4 bg-[#373e46]">
+      <div class="pl-10">
+        <p class="font-medium text-lg text-white my-3">Навигация по сайту</p>
+      <ul flex class="flex items-center justify-between">
+        <li class="font-normal text-sm text-white">Преимущества</li>
+        <li class="font-normal text-sm text-white">Состав работ</li>
+        <li class="font-normal text-sm text-white">Предварительный расчет</li>
+        <li class="font-normal text-sm text-white">Состав работ</li>
+        <li class="font-normal text-sm text-white">Наши работы</li>
+        <li class="font-normal text-sm text-white">Ответы на вопросы</li>
+      </ul>
+      <p class="font-medium text-lg text-white my-3">Магазины</p>
+      <div class="flex gap-2 justify-between my-3">
+        <div class="w-[20%]">
+          <p class="font-normal text-sm text-white">Москва, Калужское шоссе, поселение Сосенское,  ул. Сосновская 3Б</p>
+        </div>
+        <div class="w-[20%]">
+          <p class="font-normal text-sm text-white">Москва, Калужское шоссе, поселение  Десеновское, деревня Десна, ул. Рябиновая 15</p>
+        </div>
+        <div class="w-[20%]">
+          <p class="font-normal text-sm text-white">Санкт-Петербург, Межевой канал 5 АХ</p>
+        </div>
+      </div>
+      </div>
+      <div class="flex flex-col items-center justify-center">
+     <h1 class="font-normal text-sm text-white mb-3">+7 333 333 33 33</h1>
+      <button
+              class="px-[32px] py-[12px] bg-[#621f2a] text-white rounded-[43px] mb-3"
+            >
+              <p class="text-xs font-medium text-white">Заказать звонок</p>
+            </button>
+            <div class="flex gap-7">
+              <div class="flex gap-3">
+                <i style="color: #ffffff" class="fa-brands fa-telegram"></i>
+                <p class="font-medium text-lg text-white">Telegram</p>
+              </div>
+              <div class="flex gap-3">
+                <i class="fa-brands fa-whatsapp" style="color: #ffffff"></i>
+                <p class="font-medium text-lg text-white">Whatsapp</p>
+            </div>
+      </div>
+    <div class="text-center">
+      <p class="font-normal text-sm text-white opacity-[0.5]">Политика конфиденциальности
+Пользовательское <br> соглашение
+Публичная оферта</p>
+    </div>
+    </footer>
+  </body>
+</html>
